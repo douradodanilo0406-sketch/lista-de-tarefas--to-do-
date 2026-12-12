@@ -73,6 +73,7 @@ select {
 #cartaoPesquisar {
     padding-right: 1,5rem;
     margin-right: 1rem;
+    border-bottom: 1px solid #ccc;
 }
 
 #cartaoFiltro {
@@ -83,6 +84,9 @@ select {
 
 #barra-de-ferramentas {
     display: flex;
+    padding-right: 1,5rem;
+    margin-left: 0,5rem;
+    border-bottom: 1px solid #ccc;
 }
 
 #cartaoTarefa p,
@@ -112,9 +116,10 @@ select {
 #cartoes-tarefas {
     padding: 1rem;
     border-bottom: 1px solid #ccc;
-    margin-right: 1rem;
+    margin-top: 2rem;
 }
 
 .tarefas {
     display: flex;
+    margin-top: 0.5rem;
 }
