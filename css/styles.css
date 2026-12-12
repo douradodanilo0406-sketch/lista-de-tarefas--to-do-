@@ -23,13 +23,89 @@ button {
     display: flex;
     justify-content: center;
     align-items: center;
-    transition: 0.4s;
+    transition: 0,4s;
 }
 
 button:hover {
     background-color: #102f5e;
 }
 
-button:hover {
+button:hover >i {
     color: #fff;
 }
+
+button i {
+    color: #102f5e;
+    font-weight: bold;
+    pointer-events: none;
+}
+
+input,
+select {
+    padding: 0,25rem 0,5rem;
+}
+
+
+/* Lista Cabeçalho */
+.lista-container {
+    max-width: 450px;
+    margin: 5rem auto 0;
+    background-color: #fdfdfd;
+    padding: 3rem;
+    border-radius: 15px;
+}
+
+.lista-container header {
+    text-align: center;
+    padding: 0 1rem 1rem;
+    border-bottom: 1px solid #ccc;
+    font-weight: bold;
+}
+
+/* toda form */
+#cartaoTarefa,
+#cartaoEditar, {
+    padding: 1rem;
+    border-bottom: 1px solid #ccc;
+    margin-right: 1rem;
+    display: flex;
+}
+
+#cartaoPesquisar {
+    padding-right: 1rem;
+    border-right: 0.5px solid #ccc;
+    margin-right: 10rem;
+    display: flex;
+}
+
+#cartaoFiltro {
+   padding-right: 1rem;
+    border-right: 0.5px solid #ccc;
+    margin-right: 10rem;
+    display: flex;
+}
+
+#cartaoTarefa p,
+#cartaoEditar p,
+#cartaoPesquisar h4,
+#cartaoFiltro h4
+{
+    margin-bottom: 0.5rem;
+    font-weight: bold;
+}
+
+.cdt-filtro,
+.cdt-editar,
+.cdt-indicarTarefa,
+.cdt-pesquisar {
+    display: flex;
+}
+
+.cdt-indicarTarefa input {
+    margin-right: 0,3rem;
+}
+
+#cancel-edit-btn {
+    margin-top: 1rem;
+}
+

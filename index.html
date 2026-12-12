@@ -22,9 +22,9 @@
     
         <header>Lista de Tarefas</header>
 
-        <form id="toda-form">
-               <p> Tarefa </p>
-            <div class="form-control">
+        <form id="cartaoTarefa">
+            <p> Tarefa </p>
+            <div class="cdt-indicarTarefa">
                 <input
                     type="text"
                     id="todo-input"
@@ -35,9 +35,9 @@
                 </button>
             </div>
         </form>
-        <form id="eidtar-form">
+        <form id="cartaoEditar" class="hide">
             <p>Editar Tarefa</p>
-            <div class="form-control">
+            <div class="cdt-editar">
                 <input
                     type="text"
                     id="edit-input"
@@ -48,8 +48,8 @@
             </div>
             <button id="cancel-edit-btn">Cancelar</button>
         </form>
-        <div id="toolbar">
-            <div id="pesquisar">
+        <div id="cartaoPesquisar">
+            <div id="cdt-pesquisar">
                 <h4>Pesquisar Tarefa</h4>
                 <form>
                     <input
@@ -63,9 +63,9 @@
                 </form>
             </div>
         </div>
-        <div id="filtro">
+        <div id="cartaoFiltro">
             <h4>Filtrar Tarefas</h4>
-            <select id="seletor-filtro">
+            <select id="cdt-filtro">
                 <option value="all">todos</option>
                 <option value="done">feitos</option>
                 <option value="todo">a fazer</option>
