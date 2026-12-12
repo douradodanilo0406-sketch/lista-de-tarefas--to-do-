@@ -28,49 +28,52 @@
                 <input
                     type="text"
                     id="todo-input"
-                    placeholder="indicar tarefa"
-                />
+                    placeholder="indicar tarefa"/>
                 <button type="submit">
                     <i class="fa-solid fa-plus"></i>
                 </button>
             </div>
         </form>
+
         <form id="cartaoEditar" class="hide">
             <p>Editar Tarefa</p>
             <div class="cdt-editar">
                 <input
                     type="text"
-                    id="edit-input"
-                    >
+                    id="edit-input"/>
                 <button type="submit">
                     <i class="fa-solid fa-check-double"></i>
                 </button>
             </div>
             <button id="cancel-edit-btn">Cancelar</button>
         </form>
-        <div id="cartaoPesquisar">
-            <div id="cdt-pesquisar">
-                <h4>Pesquisar Tarefa</h4>
-                <form>
-                    <input
-                    type="text"
-                    id="search-input"
-                    placeholder="buscar"
-                    />
-                    <button id="botão-pesquisar">
+
+        <div id="barra-de-ferramentas">
+            <div id="cartaoPesquisar">
+                <div id="cdt-pesquisar">
+                    <h4>Pesquisar Tarefa</h4>
+                    <form>
+                        <input
+                        type="text"
+                        id="search-input"
+                        placeholder="buscar"/>
+                        <button id="botão-pesquisar">
                         <i class="fa-solid fa-delete-left"></i>
-                    </button>
-                </form>
+                        </button>
+                    </form>
+                </div>
+            </div>
+
+            <div id="cartaoFiltro">
+                <h4>Filtrar Tarefas</h4>
+                <select id="cdt-filtro">
+                    <option value="all">todos</option>
+                    <option value="done">feitos</option>
+                    <option value="todo">a fazer</option>
+                </select>
             </div>
         </div>
-        <div id="cartaoFiltro">
-            <h4>Filtrar Tarefas</h4>
-            <select id="cdt-filtro">
-                <option value="all">todos</option>
-                <option value="done">feitos</option>
-                <option value="todo">a fazer</option>
-            </select>
-        </div>
+
         <div id="cartoes-tarefas">
             <div class="tarefas">
                 <h3>Botar o Heitor Pra Dormir</h3>
