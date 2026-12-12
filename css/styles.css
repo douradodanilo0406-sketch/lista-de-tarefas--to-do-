@@ -64,11 +64,10 @@ select {
 
 /* estrutura do formulário */
 #cartaoTarefa,
-#cartaoEditar, {
+#cartaoEditar {
     padding: 1rem;
     border-bottom: 1px solid #ccc;
     margin-right: 1rem;
-
 }
 
 #cartaoPesquisar {
