@@ -3,7 +3,7 @@
     margin:0;
     padding:0;
     font-family: 'Poppins', sans-serif;
-    color:lightslategray;
+    color:rgb(17, 18, 18);
     box-sizing:border-box;
 }
 
@@ -16,8 +16,8 @@ body {
 button {
     background-color: #fdfdfd;
     color: #102f5e;
-    border: 2px solid #102f5e;
-    padding: .3rem .6rem;
+    border: 0,5px solid #102f5e;
+    padding: .10rem .6rem;
     font-size: 1rem;
     cursor: pointer;
     display: flex;
@@ -62,26 +62,27 @@ select {
     font-weight: bold;
 }
 
-/* toda form */
+/* estrutura do formulário */
 #cartaoTarefa,
 #cartaoEditar, {
     padding: 1rem;
     border-bottom: 1px solid #ccc;
     margin-right: 1rem;
-    display: flex;
+
 }
 
 #cartaoPesquisar {
-    padding-right: 1rem;
-    border-right: 0.5px solid #ccc;
-    margin-right: 10rem;
-    display: flex;
+    padding-right: 1,5rem;
+    margin-right: 1rem;
 }
 
 #cartaoFiltro {
    padding-right: 1rem;
-    border-right: 0.5px solid #ccc;
-    margin-right: 10rem;
+    border-right: 0px solid #ccc;
+    
+}
+
+#barra-de-ferramentas {
     display: flex;
 }
 
@@ -94,12 +95,6 @@ select {
     font-weight: bold;
 }
 
-.cdt-filtro,
-.cdt-editar,
-.cdt-indicarTarefa,
-.cdt-pesquisar {
-    display: flex;
-}
 
 .cdt-indicarTarefa input {
     margin-right: 0,3rem;
@@ -109,3 +104,18 @@ select {
     margin-top: 1rem;
 }
 
+.cdt-pesquisar,
+.cdt-editar,
+.cdt-indicarTarefa {
+    display: flex;
+}
+
+#cartoes-tarefas {
+    padding: 1rem;
+    border-bottom: 1px solid #ccc;
+    margin-right: 1rem;
+}
+
+.tarefas {
+    display: flex;
+}

@@ -50,18 +50,17 @@
 
         <div id="barra-de-ferramentas">
             <div id="cartaoPesquisar">
-                <div id="cdt-pesquisar">
-                    <h4>Pesquisar Tarefa</h4>
-                    <form>
-                        <input
-                        type="text"
-                        id="search-input"
-                        placeholder="buscar"/>
-                        <button id="botão-pesquisar">
-                        <i class="fa-solid fa-delete-left"></i>
-                        </button>
-                    </form>
-                </div>
+                <h4>Pesquisar Tarefa</h4>
+                <form class="cdt-pesquisar">
+                    <input
+                    type="text"
+                    id="search-input"
+                    placeholder="buscar"/>
+                    <button id="botão-pesquisar">
+                    <i class="fa-solid fa-delete-left"></i>
+                    </button>
+                 </form>
+                
             </div>
 
             <div id="cartaoFiltro">
@@ -74,18 +73,33 @@
             </div>
         </div>
 
-        <div id="cartoes-tarefas">
-            <div class="tarefas">
+        <div id="lista-de-tarefas">
+            <div id="cartoes-de-tarefas">
                 <h3>Botar o Heitor Pra Dormir</h3>
-                <button class="finalizar-lista">
+                <div class="tarefas">
+                    <button class="finalizar-lista">
                     <i class="fa-solid fa-check"></i>
-                </button>
-                <button class="editar-lista">
+                    </button>
+                    <button class="editar-lista">
                     <i class="fa-solid fa-pen"></i>
-                </button>
-                <button class="remover-lista">
+                    </button>
+                    <button class="remover-lista">
                     <i class="fa-solid fa-xmark"></i>
-                </button>
+                    </button>
+                </div>
+
+                <h3>estudar enquanto o heitor dorme</h3>
+                <div class="tarefas">
+                    <button class="finalizar-lista">
+                    <i class="fa-solid fa-check"></i>
+                    </button>
+                    <button class="editar-lista">
+                    <i class="fa-solid fa-pen"></i>
+                    </button>
+                    <button class="remover-lista">
+                    <i class="fa-solid fa-xmark"></i>
+                    </button>
+                </div>
             </div>
         </div>
     </div>
