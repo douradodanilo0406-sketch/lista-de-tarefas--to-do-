@@ -23,7 +23,7 @@
         <header>Lista de Tarefas</header>
 
         <form id="toda-form">
-         <p> Tarefa </p>
+               <p> Tarefa </p>
             <div class="form-control">
                 <input
                     type="text"
@@ -45,8 +45,46 @@
                 <button type="submit">
                     <i class="fa-solid fa-check-double"></i>
                 </button>
+            </div>
+            <button id="cancel-edit-btn">Cancelar</button>
         </form>
-        
+        <div id="toolbar">
+            <div id="pesquisar">
+                <h4>Pesquisar Tarefa</h4>
+                <form>
+                    <input
+                    type="text"
+                    id="search-input"
+                    placeholder="buscar"
+                    />
+                    <button id="botão-pesquisar">
+                        <i class="fa-solid fa-delete-left"></i>
+                    </button>
+                </form>
+            </div>
+        </div>
+        <div id="filtro">
+            <h4>Filtrar Tarefas</h4>
+            <select id="seletor-filtro">
+                <option value="all">todos</option>
+                <option value="done">feitos</option>
+                <option value="todo">a fazer</option>
+            </select>
+        </div>
+        <div id="cartoes-tarefas">
+            <div class="tarefas">
+                <h3>Botar o Heitor Pra Dormir</h3>
+                <button class="finalizar-lista">
+                    <i class="fa-solid fa-check"></i>
+                </button>
+                <button class="editar-lista">
+                    <i class="fa-solid fa-pen"></i>
+                </button>
+                <button class="remover-lista">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+            </div>
+        </div>
     </div>
 </body>
 </html>
