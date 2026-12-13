@@ -14,6 +14,9 @@ const cartoesDeTarefas = document.querySelector("#cartoes-de-tarefas");
 const btnCancelar = document.querySelector("#cancel-edit-btn");
 
 // funções
+
+    // Cartão Tarefa
+
 const saveLista = (text) => {
     const tarefa_a_fazer = document.createElement("div");
     tarefa_a_fazer.classList.add("tarefas");
@@ -39,7 +42,11 @@ const saveLista = (text) => {
 
     cartoesDeTarefas.appendChild(tarefa_a_fazer);    
 };
+
+
 // eventos
+
+    // Cartão Tarefa
 
 formCartaoTarefa.addEventListener("submit", (e) => {
     e.preventDefault();
@@ -49,4 +56,4 @@ formCartaoTarefa.addEventListener("submit", (e) => {
     if(valorInput) {
         saveLista(valorInput)
     }
-})
+});
