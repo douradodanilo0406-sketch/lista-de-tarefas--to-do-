@@ -16,14 +16,14 @@ body {
 button {
     background-color: #fdfdfd;
     color: #102f5e;
-    border: 0,5px solid #102f5e;
+    border: 0.5px solid #102f5e;
     padding: .10rem .6rem;
     font-size: 1rem;
     cursor: pointer;
     display: flex;
     justify-content: center;
     align-items: center;
-    transition: 0,4s;
+    transition: 0.4s;
 }
 
 button:hover {
@@ -42,7 +42,7 @@ button i {
 
 input,
 select {
-    padding: 0,25rem 0,5rem;
+    padding: 0.25rem 0.5rem;
 }
 
 
@@ -71,7 +71,7 @@ select {
 }
 
 #cartaoPesquisar {
-    padding-right: 1,5rem;
+    padding-right: 1.5rem;
     margin-right: 1rem;
     border-bottom: 1px solid #ccc;
 }
@@ -84,8 +84,8 @@ select {
 
 #barra-de-ferramentas {
     display: flex;
-    padding-right: 1,5rem;
-    margin-left: 0,5rem;
+    padding-right: 1.5rem;
+    margin-left: 0.5rem;
     border-bottom: 1px solid #ccc;
 }
 
@@ -100,7 +100,7 @@ select {
 
 
 .cdt-indicarTarefa input {
-    margin-right: 0,3rem;
+    margin-right: 0.3rem;
 }
 
 #cancel-edit-btn {
@@ -113,7 +113,7 @@ select {
     display: flex;
 }
 
-#cartoes-tarefas {
+#cartoes-de-tarefas {
     padding: 1rem;
     border-bottom: 1px solid #ccc;
     margin-top: 2rem;
