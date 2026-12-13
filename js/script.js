@@ -14,7 +14,15 @@ const cartoesDeTarefas = document.querySelector("#cartoes-de-tarefas");
 const cartaoTarefaIndividual = document.querySelector(".tarefas");
 
 // funções
+const saveLista = (text) => {
+    const tarefa_a_fazer = document.createElement("div");
+    tarefa_a_fazer.classList.add("valorInput")
 
+    const tarefa_a_fazerTitulo = document.createElement("h3");
+    tarefa_a_fazerTitulo.innerText = text;
+    tarefa_a_fazer.appendChild(tarefa_a_fazerTitulo);
+    console.log(tarefa_a_fazer)
+}
 // eventos
 
 formCartaoTarefa.addEventListener("submit", (e) => {
@@ -23,6 +31,6 @@ formCartaoTarefa.addEventListener("submit", (e) => {
     const valorInput = inputCdtCartaoTarefa.value
 
     if(valorInput) {
-        console.log(valorInput)
+        saveLista(valorInput)
     }
 })
