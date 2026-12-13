@@ -16,13 +16,29 @@ const cartaoTarefaIndividual = document.querySelector(".tarefas");
 // funções
 const saveLista = (text) => {
     const tarefa_a_fazer = document.createElement("div");
-    tarefa_a_fazer.classList.add("valorInput")
+    tarefa_a_fazer.classList.add("valorInput");
 
     const tarefa_a_fazerTitulo = document.createElement("h3");
     tarefa_a_fazerTitulo.innerText = text;
     tarefa_a_fazer.appendChild(tarefa_a_fazerTitulo);
-    console.log(tarefa_a_fazer)
-}
+
+    const finalizarBtn = document.createElement("button");
+    finalizarBtn.classList.add("finalizar-lista");
+    finalizarBtn.innerHTML = '<i class="fa-solid fa-check"></i>';
+    tarefa_a_fazer.appendChild(finalizarBtn);
+
+    const editarBtn = document.createElement("button");
+    editarBtn.classList.add("editar-lista");
+    editarBtn.innerHTML = '<i class="fa-solid fa-pen"></i>';
+    tarefa_a_fazer.appendChild(editarBtn);
+
+    const removerBtn = document.createElement("button");
+    removerBtn.classList.add("remover-lista");
+    removerBtn.innerHTML = '<i class="fa-solid fa-xmark"></i>';
+    tarefa_a_fazer.appendChild(removerBtn);
+
+    cartoesDeTarefas.appendChild(tarefa_a_fazer);    
+};
 // eventos
 
 formCartaoTarefa.addEventListener("submit", (e) => {
