@@ -47,7 +47,7 @@ select {
 
 
 /* Lista Cabeçalho */
-.lista-container {
+#lista-container {
     max-width: 450px;
     margin: 5rem auto 0;
     background-color: #fdfdfd;
@@ -92,8 +92,11 @@ select {
 #cartaoTarefa p,
 #cartaoEditar p,
 #cartaoPesquisar h4,
-#cartaoFiltro h4
+#cartaoFiltro h4,
+.tarefas h3
 {
+    margin-left: 0.5rem;
+    margin-right: 0.5;
     margin-bottom: 0.5rem;
     font-weight: bold;
 }
@@ -121,4 +124,7 @@ select {
 
 .tarefas {
     display: flex;
+    padding: 1rem;
+    border-bottom: 1px solid #ccc;
+    margin-top: 2rem;
 }
